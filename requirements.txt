@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+scikit-optimize
+# stable-baselines3 # optional for BO demo
+gymnasium # using gymnasium instead of gym
+opencv-python
+pyyaml
+pandas

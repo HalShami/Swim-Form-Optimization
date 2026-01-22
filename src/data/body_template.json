@@ -1,0 +1,11 @@
+{
+  "id": "demo_swimmer_A",
+  "height": 1.82,
+  "mass": 75,
+  "arm_length": 0.78,
+  "forearm_length": 0.32,
+  "leg_length": 0.95,
+  "elbow_pos_fraction": 0.42,
+  "shoulder_width": 0.44,
+  "torso_length": 0.50
+}
